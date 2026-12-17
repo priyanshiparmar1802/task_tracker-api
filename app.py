@@ -8,3 +8,7 @@ app.include_router(task_router)
 @app.get("/")
 def home():
     return {"message": "Task Tracker API is running"}
+
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
